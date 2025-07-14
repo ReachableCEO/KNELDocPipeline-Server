@@ -12,7 +12,7 @@ PDFMetadataFileInput="$3"
 export PDFMetadataFile
 PDFMetadataFile="$4"
 
-$MO_PATH $YamlInputTemplateFile > $PDFMetadataFile
+$MO_PATH $PDFMetadataFileInput > $PDFMetadataFile
 
 pandoc \
 $MarkdownInput \
